@@ -1,0 +1,4 @@
+cd D:\WorkStation\Software_Engineer_Learning\Sem9\FYP2\MyProject\UserFront\python_service
+pip install -r requirements.txt
+uvicorn app:app --host 127.0.0.1 --port 5101
+uvicorn app:app --host 127.0.0.1 --port 5101

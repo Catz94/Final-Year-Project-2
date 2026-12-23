@@ -1,0 +1,7 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+faster-whisper>=1.1.0
+nvidia-cublas-cu12==12.9.2.10; platform_system == "Windows"
+nvidia-cuda-runtime-cu12==12.9.79; platform_system == "Windows"
+nvidia-cudnn-cu12==9.29.0.40; platform_system == "Windows"

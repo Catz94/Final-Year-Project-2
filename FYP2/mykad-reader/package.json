@@ -1,0 +1,12 @@
+{
+  "name": "userfront-mykad-reader",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "pcsclite": "^1.0.1"
+  }
+}
